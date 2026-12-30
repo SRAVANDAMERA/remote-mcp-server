@@ -5,7 +5,7 @@ import operator
 from datetime import datetime, timezone
 from urllib.parse import urlparse
 from typing import Any
-from .database.mysql import (
+from remote_mcp.database.mysql import (
     get_db_connection,
     quote_identifier,
     check_database_connection,
